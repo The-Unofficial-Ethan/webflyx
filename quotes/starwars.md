@@ -1,0 +1,5 @@
+- "May the Fource be with you"
+- "I find your lack of faith disturbing" 
+- "I am your father"
+- " Do od do not. There is no try"
+- "I've got a bad feeling about this"
